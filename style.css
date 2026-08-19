@@ -1,0 +1,104 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+header{
+    color: rgb(98, 0, 235);
+    background-color: aliceblue;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 0;
+    border-bottom: 1px solid var(--border-color);
+}
+body{
+    font-size: 17px;
+}
+#personal{
+   text-align: center;
+   margin-top: 100px;
+   margin-bottom: 100px;
+   gap: 20px;
+   font-size: 22px;
+   border-bottom: 2px solid black;
+   padding-bottom: 100px;
+}
+h1 {
+    font-size: 50px;
+}
+ul {
+    list-style: none;
+    padding: 0%;
+}
+nav ul {
+    display: flex;
+}
+nav ul li a{
+    padding: 0.25rem 0.5rem;
+    text-decoration: none;
+    color: rgb(98, 0, 235);
+}
+header{
+    font-size: 24px;
+}
+.columns{
+    display: flex;
+    padding-bottom: 90px;
+    justify-content: space-around;
+    border-bottom: 2px solid black;
+}
+
+#experience,
+#education,
+#projects{
+    border: 2px solid black;
+    border-radius: 12px;
+    padding: 20px;
+}
+#experience article{
+    padding-bottom: 24px;
+    margin-bottom: 24px;
+}
+#experience article:not(:last-child) {
+   border-bottom: 2px solid black;
+}
+#projects li {
+  margin-top: 8px;
+  padding-bottom: 8px;
+  border-bottom: 2px solid black;
+}
+#projects li:not(:last-child) {
+  padding-bottom: 8px;
+  border-bottom: 2px solid black;
+}
+#reviews{
+    margin-top: 20px;
+    margin-bottom: 20px;
+    text-align: center;
+    font-size: large;
+}
+.reviews-list{
+    margin-top: 20px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+blockquote{
+    border: 2px solid black;
+    border-radius: 12px;
+    padding:20px;
+}
+footer{
+    text-align: center;
+    font-size: 20px;
+}
+cite{
+  text-decoration: gray;
+}
+h1, h2, h3 {
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  font-family: "Inter", sans-serif;
+}
